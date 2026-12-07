@@ -6,3 +6,4 @@
 .env.*
 *.log
 cookies.txt
+/e2e/target
